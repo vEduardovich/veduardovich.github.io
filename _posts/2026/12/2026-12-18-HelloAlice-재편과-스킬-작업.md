@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "수면만 기록"
+title: "HelloAlice 재편과 스킬 작업"
 permalink: 2026/12/18/
 categories: [ 일상 ]
 ---
