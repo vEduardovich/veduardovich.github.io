@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "motking 학습과 Mac dock앱 완료"
+title: "[26-12-21] motking 학습과 Mac dock앱 완료"
 permalink: 2026/12/21/
 categories: [ 일상 ]
 ---
